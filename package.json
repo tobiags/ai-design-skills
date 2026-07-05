@@ -1,0 +1,48 @@
+{
+  "name": "ai-design-skills",
+  "version": "1.1.2",
+  "description": "Design Intelligence for AI Agents - 35 structured design languages for UI transformation",
+  "type": "module",
+  "main": "./bin/cli.js",
+  "bin": {
+    "ai-design-skills": "./bin/cli.js"
+  },
+  "exports": {
+    ".": "./bin/cli.js",
+    "./skills": "./skills/",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "skills",
+    "types",
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "ai",
+    "design",
+    "ui",
+    "design-system",
+    "claude",
+    "skills",
+    "prompt",
+    "css",
+    "html",
+    "react"
+  ],
+  "author": "Manav",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Manavarya09/ai-design-skills"
+  },
+  "homepage": "https://manavarya09.github.io/ai-design-skills",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
